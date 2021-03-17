@@ -14,7 +14,7 @@ style(style_name, page) { back = "Red"; }
 
 page(page_name, style_name) 
 {
-//Page Contents
+// Page Contents - "//" - allows to comment out piece of code or to create a comment like this one
 }
 ```
 
