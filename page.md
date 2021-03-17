@@ -17,5 +17,6 @@ page(page_name, style_name)
 // Page Contents - "//" - allows to comment out piece of code or to create a comment like this one
 }
 ```
-
+## Page styles
+Before you create page you need to specify its style
 
