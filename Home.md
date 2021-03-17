@@ -2,7 +2,7 @@
 
 ## Index
 
-* Basic Commands - The Creation of Screen Entities
+* Basic Commands - GUI - Graphical User Interface - The Creation of Screen Entities
   * [PAGE - creating application screens](https://github.com/noritake-itron/iDevOs_syntax_reference/wiki/page)
   * [TEXT - adding, editing & formatting text on pages](https://github.com/noritake-itron/iDevOs_syntax_reference/wiki/page)
   * [DRAW - drawing lines, boxes, circles & graphs](https://github.com/noritake-itron/iDevOs_syntax_reference/wiki/page)
