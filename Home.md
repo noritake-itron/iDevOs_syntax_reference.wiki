@@ -3,8 +3,8 @@
 ## Index
 
 * Basic Commands - The Creation of Screen Entities
-  * [PAGE](https://github.com/noritake-itron/iDevOs_syntax_reference/wiki/page)
-  * [TEXT](https://github.com/noritake-itron/iDevOs_syntax_reference/wiki/page)
-  * [DRAW](https://github.com/noritake-itron/iDevOs_syntax_reference/wiki/page)
-  * [IMG](https://github.com/noritake-itron/iDevOs_syntax_reference/wiki/page)
-  * [KEY](https://github.com/noritake-itron/iDevOs_syntax_reference/wiki/key)
+  * [PAGE - creating application screens](https://github.com/noritake-itron/iDevOs_syntax_reference/wiki/page)
+  * [TEXT - adding, editing & formatting text on pages](https://github.com/noritake-itron/iDevOs_syntax_reference/wiki/page)
+  * [DRAW - drawing lines, boxes, circles & graphs](https://github.com/noritake-itron/iDevOs_syntax_reference/wiki/page)
+  * [IMG - implementing images in the application](https://github.com/noritake-itron/iDevOs_syntax_reference/wiki/page)
+  * [KEY - introducing an invisible touch - buttons](https://github.com/noritake-itron/iDevOs_syntax_reference/wiki/key)
